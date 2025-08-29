@@ -1,0 +1,14 @@
+// Product.java (Entity)
+@Entity
+public class Product {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    private String name;
+    private double price;
+
+    // getters and setters
+}
+// ProductRepository.java
+@Repository
+public interface ProductRepository extends JpaRepository<Product, Long> {}
